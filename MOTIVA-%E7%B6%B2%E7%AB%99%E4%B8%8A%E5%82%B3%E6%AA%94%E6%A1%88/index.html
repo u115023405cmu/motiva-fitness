@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#17251f"/>
+<meta name="description" content="MOTIVA：把增肌減脂目標化為能長期持續的運動、飲食與生活計畫。"/>
+<title>MOTIVA — Your Fitness, Your Rhythm</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" data-nav="dashboard"><span class="brand-mark">m<span>.</span></span><span class="brand-copy"><strong>MOTIVA</strong><small>your fitness, your rhythm</small></span></a>
+    <div class="sidebar-caption">MY SPACE</div>
+    <nav id="nav" class="nav" aria-label="主要導覽">
+      <button data-view="dashboard" class="nav-item active"><span class="nav-glyph">◫</span> 個人總覽</button>
+      <button data-view="plan" class="nav-item"><span class="nav-glyph">▤</span> 我的運動計畫</button>
+      <button data-view="food" class="nav-item"><span class="nav-glyph">◉</span> 飲食與採買</button>
+      <button data-view="exercise" class="nav-item"><span class="nav-glyph">↗</span> 動作教學</button>
+      <button data-view="logs" class="nav-item"><span class="nav-glyph">✎</span> 每日紀錄</button>
+      <button data-view="insights" class="nav-item"><span class="nav-glyph">⌁</span> 進度分析</button>
+      <button data-view="coach" class="nav-item"><span class="nav-glyph">✦</span> AI 教練</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="side-tip"><span>✳</span><p>穩定地進步<br/><strong>比完美更重要。</strong></p></div>
+      <button class="profile-link" data-view="settings"><span class="avatar" id="avatarLetter">M</span><span><strong id="sideName">示範使用者</strong><small>個人設定與資料</small></span><span class="chev">›</span></button>
+    </div>
+  </aside>
+  <div class="stage">
+    <header class="topbar"><div class="breadcrumb">MOTIVA <span>／</span> <strong id="crumb">個人總覽</strong></div><div class="top-actions"><span class="saved-indicator"><i></i> 自動儲存在此瀏覽器</span><button class="top-settings" data-view="settings" aria-label="開啟設定">⚙</button></div></header>
+    <main id="app" tabindex="-1" aria-live="polite"></main>
+    <footer class="foot">MOTIVA · 期末專案互動原型 <span>｜</span> 僅供一般健康教育，不提供診斷、治療或個別醫療處方。</footer>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
